@@ -9,5 +9,9 @@ IOT Django REST framework Web API
 Iotdashboard REST framework Web API ile güçlendirilmiştir.
 
 
+.. toctree::
+   :maxdepth: 2
 
+   post
+   get
 
