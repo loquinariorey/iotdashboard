@@ -20,11 +20,11 @@ import urllib
 import urllib2
 import random
 
-headers = {'content-type': 'application/json'}
-API_KEY = "0cd76eb-5f3b179"
-url = 'http://localhost:8000/api/v1/data/' + API_KEY
+API_KEY = "c791e11-d9ab779"
+url = 'http://localhost:8000/api/v1/datas/' + API_KEY
+auth=('iottestuser', 'iot12345**')
 
-data = {"username":"iottestuser", "password":"iot12345**", "name_id":"test", "value":"45", }
+data = {"name_id":"test", "value":"45"}
 
 data = urllib.urlencode(data)
 

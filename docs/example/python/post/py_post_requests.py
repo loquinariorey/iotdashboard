@@ -15,16 +15,14 @@ You can find project details on our project page https://iothook.com and wiki ht
 """
 
 import requests
-import httplib, urllib
+import json
 
-API_KEY = "0cd76eb-5f3b179"
+API_KEY = "c791e11-d9ab779"
+url = 'http://localhost:8000/api/v1/datas/' + API_KEY
 
-url = 'http://localhost:8000/api/v1/data/' + API_KEY
+datas = {'name_id':'test','value':'66'}
 
-datas = urllib.urlencode({"name_id":"test", "value":"45", })
+auth=('iottestuser', 'iot12345**')
 
-
-resp = requests.post(url, data=datas, auth=('iottestuser', 'iot12345**'))
-
-print resp
-
+response = requests.post(url, data=datas, auth=auth)
+print response
