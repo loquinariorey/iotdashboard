@@ -17,12 +17,13 @@ You can find project details on our project page https://iothook.com and wiki ht
 import requests
 import json
 
-API_KEY = "c791e11-d9ab779"
-url = 'http://localhost:8000/api/v1/datas/' + API_KEY
+url = 'http://localhost:8000/api/v1/datas/'
 
-datas = {'name_id':'test','value':'66'}
+datas = {'api_key':'311b9c68f7e64bdfb77aab1e4d53aaf04378a463',
+        'element_id_1':'a', 'value_1':10,
+        'element_id_2':'b', 'value_2':20}
 
-auth=('iottestuser', 'iot12345**')
+auth=('admin', 'Aa1234567890')
 
 response = requests.post(url, data=datas, auth=auth)
 print response
