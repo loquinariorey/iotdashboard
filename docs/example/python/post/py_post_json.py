@@ -26,16 +26,17 @@ import time
 
 
 headers = {'Content-type': 'application/json'}
-url = 'http://localhost:8000/api/v1/datas/'
+
+# url = 'http://localhost:8000/api/v1/datas/'
+url = 'http://iotdashboard.pythonanywhere.com/api/v1/datas/'
+
 
 auth=('admin', 'Aa1234567890')
 
 for i in range(100):
     data={
-        'api_key':'311b9c68f7e64bdfb77aab1e4d53aaf04378a463',
+        'api_key':'befb1ce654864a0ebf6ca1d0e901c2374d308e99',
         'value_1':i*10,
-        'value_2':i*10,
-        'value_3':i*10,
         }
 
     data_json = json.dumps(data)
