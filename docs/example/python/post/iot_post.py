@@ -45,9 +45,9 @@ headers = {'Content-type': 'application/json'}
 
 url = 'http://localhost:8000/api/datas/'
 
-for i in range(100):
+for i in range(1):
     data = {
-        'api_key': '123',
+        'api_key': '111',
         'field_1': random.randint(1, 10),
         'field_2': round(random.uniform(0.0,10.0), 2),
     }
@@ -56,4 +56,4 @@ for i in range(100):
 
     response = requests.post(url, data=data_json, headers=headers)
     pprint.pprint(response.json())
-    time.sleep(15)
+    time.sleep(5)
